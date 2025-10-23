@@ -1,0 +1,31 @@
+# DeepSeek-OCR Requirements for Windows + CUDA
+# Aligned with official DeepSeek-OCR requirements where applicable
+# Compatible with RTX 3090 (CUDA Compute Capability sm_86)
+
+# Note: Install PyTorch separately based on your CUDA version:
+# For CUDA 11.8 (official): pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu118
+# For CUDA 12.1 (RTX 3090): pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+# PyTorch will be installed by setup script
+
+# Transformers and tokenizers (official versions)
+transformers==4.46.3
+tokenizers==0.20.3
+
+# Document processing
+PyMuPDF>=1.23.0
+img2pdf>=0.5.0
+Pillow>=10.0.0
+
+# Utilities
+safetensors>=0.4.0
+accelerate>=0.20.0
+sentencepiece>=0.1.99
+einops>=0.7.0
+numpy>=1.24.0
+easydict
+addict
+
+# Optional but highly recommended for better performance
+# flash-attn==2.7.3 --no-build-isolation
+# Note: On Windows, this may require Visual Studio Build Tools
+# The script will auto-fallback to eager attention if not available

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Model files (large)
+DeepSeek-OCR-model/
+*.safetensors
+*.bin
+*.pt
+
+# Repositories
+DeepSeek-OCR/
+
+# Output files
+output/
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.mmd
+
+# Keep documentation markdown files
+!README.md
+!QUICKSTART.md
+!DOCKER.md
+!OFFICIAL_ALIGNMENT.md
+!examples/README.md
+
+# Test images
+test_image.*
+ft.jpeg
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
